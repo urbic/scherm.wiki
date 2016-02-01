@@ -48,3 +48,7 @@
 * _`$self`_->**`restoreCursor`**
 
   Restore previously saved cursor location.
+
+* _`$self`_->**`locateCursor`**
+
+  Return the current cursor location (row and column) in two-element array.
