@@ -1,12 +1,24 @@
 
 # Methods
 
-## Text output
+## Constructor
+
+* `Scherm`->**`new`**
+
+  Create and return a new `Scherm` object.
+
+## Text Output
 
 * _`$self`_->**`writeString`**(_`$string`_)
 
-Output _`$string`_ at the current cursor position. The cursor is moved to the position after the last outputted character.
+  Output _`$string`_ at the current cursor position. The cursor is moved to the position after the last outputted character.
 
 * _`$self`_->**`fillCharacter`**(_`$character`_, _`$height`_, _`$width`_)
 
-Fills a rectangular area of the screen with a given _`$height`_ and _`$width`_ using a given _`$character`_. The upper left corner of the rectangle is in the current cursor position. The cursor is moved to the position after the lower-right corner of the rectangle.
+  Fill a rectangular area of the screen with a given _`$height`_ and _`$width`_ using a given _`$character`_. The upper left corner of the rectangle is in the current cursor position. The cursor is moved to the position after the lower-right corner of the rectangle.
+
+## Cursor Movement and Location
+
+* _`$self`_->**`moveCursor`**(_`$row`_, _`$column`_)
+
+Move the cursor to the given _`$row`_ and _`$column`_.
