@@ -52,3 +52,9 @@
 * _`$self`_->**`locateCursor`**
 
   Return the current cursor location (row and column) in two-element array.
+
+## Cursor Visibility
+
+* _`$self`_->**`setCursorVisibility`**(_`$visibility`_)
+
+  Set cursor visibility mode to _`$visibility`_. Available modes are: **`CURSOR_INVISIBLE`**, **`CURSOR_NORMAL`**, **`CURSOR_VERY_VISIBLE`**.
