@@ -10,7 +10,7 @@
 
   Move cursor to the given _`$column`_.
 
-* _`$self`_->**`homeCursor`**
+* _`$self`_->**`moveCursorHome`**
 
   Move the cursor to the upper left corner of the screen.
 
