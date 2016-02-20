@@ -1,5 +1,3 @@
-## Clear the Screen
-
 * _`$self`_->**`clearScreen`**
 
   Clear the screen.
