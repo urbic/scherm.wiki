@@ -4,11 +4,15 @@
 
 * _`$self`_->**`moveCursorToRow`**(_`$row`_)
 
-  Move cursor to the given _`$row`_.
+  Move the cursor to the given _`$row`_.
 
 * _`$self`_->**`moveCursorToColumn`**(_`$column`_)
 
-  Move cursor to the given _`$column`_.
+  Move the cursor to the given _`$column`_.
+
+* _`$self`_->**`shiftCursor`**(_`$direction`_, _`$n`_)
+
+  Move cursor relative to the current position in the given _`$direction`_ in _`$n`_ steps. Valid directions are **`DIR_RIGHT`**, **`DIR_UP`**, **`DIR_LEFT`**, **`DIR_DOWN`**.
 
 * _`$self`_->**`moveCursorHome`**
 
