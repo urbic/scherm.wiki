@@ -2,6 +2,14 @@
 
   Move the cursor to the given _`$row`_ and _`$column`_.
 
+* _`$self`_->**`moveCursorToRow`**(_`$row`_)
+
+  Move cursor to the given _`$row`_.
+
+* _`$self`_->**`moveCursorToColumn`**(_`$column`_)
+
+  Move cursor to the given _`$column`_.
+
 * _`$self`_->**`homeCursor`**
 
   Move the cursor to the upper left corner of the screen.
